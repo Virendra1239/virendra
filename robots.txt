@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://virendra1239.github.io/virendra/sitemap.xml
